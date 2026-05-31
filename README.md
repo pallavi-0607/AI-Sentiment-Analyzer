@@ -1,2 +1,4 @@
-# AI-Sentiment-Analyzer
-AI-powered Sentiment Analysis project using Python and HuggingFace Transformers. It classifies text as Positive or Negative.
+📌 AI Sentiment Analyzer
+
+An AI-powered Sentiment Analysis project built using Python and HuggingFace Transformers.
+It classifies input text into Positive or Negative sentiment.
